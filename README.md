@@ -139,7 +139,7 @@ Display: `rental_count_category` and `number_of_customers`.
 ---
 
 ## 🧮 Tools Used
-- **SQL** (MySQL / PostgreSQL / SQLite)
+- **SQL** (MSSQL)
 - **LearnSQL.com Dataset**
 
 ---
